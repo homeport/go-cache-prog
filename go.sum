@@ -14,8 +14,8 @@ github.com/gabriel-vasile/mimetype v1.4.17 h1:asIKbm1+9cHXIqSH3c0TgmSTXocBxqpOAu
 github.com/gabriel-vasile/mimetype v1.4.17/go.mod h1:3oFFwxX8kTklZwzIl2aQEDZT0lKY8xH92ST88bAwba4=
 github.com/go-logr/logr v1.4.3 h1:CjnDlHq8ikf6E492q6eKboGOC0T8CDaOvkHCIg8idEI=
 github.com/go-logr/logr v1.4.3/go.mod h1:9T104GzyrTigFIr8wt5mBrctHMim0Nb2HLGrmQ40KvY=
-github.com/go-openapi/errors v0.22.9 h1:HI9+SyVYiRzyeBQGv0CbWbQa+u2S0nny7G7AhY+UMiM=
-github.com/go-openapi/errors v0.22.9/go.mod h1:R73q66sXP2smzAGgFOI4nqtusRK2xN5pYCjsij+KX58=
+github.com/go-openapi/errors v0.23.0 h1:pFjHzz0aegNzj8GzmbuL1J3WN5gdtmr6SCrB5TrqG7M=
+github.com/go-openapi/errors v0.23.0/go.mod h1:0FllCwpHz00paisHRInNYGXuOCsjRVqPcuC3tbiSOnk=
 github.com/go-openapi/strfmt v0.28.2 h1:5xwIRqnxLqYSrO4MroFzy9wehE2B0WwQKEhVjA3xMJE=
 github.com/go-openapi/strfmt v0.28.2/go.mod h1:RF1LxGo529ZO490fwO9Dz0x+ofiIVF6LQOmV8sQzVSY=
 github.com/go-openapi/testify/v2 v2.9.0 h1:X2gpUXz8bLQdeaXm+SHwbdl5T/YoecPEM3YQYmSXL0A=
